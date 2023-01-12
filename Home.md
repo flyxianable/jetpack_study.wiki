@@ -10,9 +10,13 @@ Welcome to the jetpack_demo wiki!![说明]
 1、主工程build.gradle
 
 android {
+
     ...
+
     dataBinding {
+
         enabled = true
+
     }
 }
 
